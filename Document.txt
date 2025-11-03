@@ -1,0 +1,13 @@
+
+sudo apt-get update && sudo apt-get install -y tesseract-ocr libtesseract-dev poppler-utils
+
+python -m venv .venv && source .venv/bin/activate
+pip install --upgrade pip
+pip install fastapi uvicorn[standard] pydantic pillow numpy pandas
+pip install pytesseract pdf2image opencv-python
+pip install spacy==3.*  # and a model:
+python -m spacy download en_core_web_sm
+pip install "torch>=2.2" torchvision --index-url https://download.pytorch.org/whl/cu121
+pip install transformers sentence-transformers
+pip install shap lime
+pip install easyocr paddleocr

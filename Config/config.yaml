@@ -1,0 +1,12 @@
+
+models:
+  layoutlm_doc_qa: "impira/layoutlm-document-qa"
+  donut_docvqa: "naver-clova-ix/donut-base-finetuned-docvqa"
+reasoning:
+  invoice_total_tolerance_pct: 1.0
+  min_confidence: 0.5
+ocr:
+  engine: "tesseract"
+api:
+  host: "0.0.0.0"
+  port: 8000
